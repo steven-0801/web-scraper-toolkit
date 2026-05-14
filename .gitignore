@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Data output files (keep folder, ignore contents)
+data/*.csv
+data/*.json
+data/*.db
+!data/.gitkeep
+
+# Log files
+logs/
+*.log
+
+# Output directory
+output/
+
+# Selenium drivers (optional, can be redownloaded)
+chromedriver
+geckodriver
+
+# Environment variables
+.env
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
